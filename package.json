@@ -1,0 +1,30 @@
+{
+  "name": "cursor-changelog-sync",
+  "version": "1.0.0",
+  "description": "Cursor Changelog を Notion に同期するツール",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "sync": "ts-node src/index.ts",
+    "sync:dry-run": "ts-node src/index.ts --dry-run"
+  },
+  "keywords": [
+    "cursor",
+    "changelog",
+    "notion"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@notionhq/client": "^5.4.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  }
+}
+
